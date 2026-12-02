@@ -1,33 +1,14 @@
-<h1 align="center">Hi 👋, I'm Shoukath</h1>
-<p align="center"><i>Python · Machine Learning · Web Projects</i></p>
+I build machine learning and web projects with Python. I enjoy NLP, classification and recommendation systems.
 
-<p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=SHOUKATH2006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" alt="GitHub stats">
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SHOUKATH2006&layout=compact&theme=tokyonight&hide_border=true" height="165" alt="Top languages">
-</p>
+<a href="https://github.com/SHOUKATH2006"><img src="https://github-readme-stats.vercel.app/api?username=SHOUKATH2006&show_icons=true&theme=dark&hide_border=false&count_private=true" alt="GitHub stats"></a>
 
-<h3 align="center">🛠️ Tech I use</h3>
-<p align="center">
-<img src="https://skillicons.dev/icons?i=python,jupyter,pandas,numpy,sklearn,js,react,redux,vite,html,css,git,github&perline=13" alt="Tech icons">
-</p>
-
-<h3 align="center">🐍 Contribution snake</h3>
-<p align="center">
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SHOUKATH2006/SHOUKATH2006/output/github-snake-dark.svg">
-<img alt="Contribution snake" src="https://raw.githubusercontent.com/SHOUKATH2006/SHOUKATH2006/output/github-snake.svg">
-</picture>
-</p>
-
-<h3 align="center">🚀 Projects</h3>
-
-| Project | What's inside |
-|:--|:--|
-| [**Heart Disease Detection**](https://github.com/SHOUKATH2006/HexSoftwares_Project_HEART-DISEASE-DETECTION) | Logistic Regression and Random Forest models |
-| [**Sentiment Analysis**](https://github.com/SHOUKATH2006/HexSoftwares_Project_Sentiment-Analysis) | Text sentiment with NLTK and TextBlob |
-| [**News Summarizer**](https://github.com/SHOUKATH2006/HexSoftwares_Project_Summarize-News-Articles-with-ML) | Article summaries with a BART transformer |
-| [**Netflix Recommender**](https://github.com/SHOUKATH2006/Netflix-movie-TV-show-recommendation-system) | TF-IDF + cosine similarity, with Gradio |
-
-<p align="center">
-<img src="https://komarev.com/ghpvc/?username=SHOUKATH2006&label=Profile%20views&color=7aa2f7&style=for-the-badge" alt="Profile views">
-</p>
+Skills
+<table> <tr> <th align="left">Data &amp; ML</th> <th align="left">NLP</th> <th align="left">Web</th> </tr> <tr> <td valign="top"><img src="https://skillicons.dev/icons?i=python,pandas,numpy,sklearn&perline=2" alt="Python, Pandas, NumPy, scikit-learn"></td> <td valign="top"> <img src="https://img.shields.io/badge/NLTK-154F5B?style=for-the-badge" alt="NLTK"><br> <img src="https://img.shields.io/badge/TEXTBLOB-2E8B57?style=for-the-badge" alt="TextBlob"><br> <img src="https://img.shields.io/badge/TRANSFORMERS-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Transformers"> </td> <td valign="top"><img src="https://skillicons.dev/icons?i=react,redux,vite,js,html,css&perline=3" alt="React, Redux, Vite, JavaScript, HTML, CSS"></td> </tr> </table>
+Tools I like
+<p align="center"> <img src="https://img.shields.io/badge/JUPYTER-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"> <img src="https://img.shields.io/badge/GRADIO-F97316?style=for-the-badge&logo=gradio&logoColor=white" alt="Gradio"> <img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"> <img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"> </p>
+Projects
+Project	What's inside
+Heart Disease Detection	Logistic Regression and Random Forest models
+Sentiment Analysis	Text sentiment with NLTK and TextBlob
+News Summarizer	Article summaries with a BART transformer
+Netflix Recommender	TF-IDF + cosine similarity, with Gradio
